@@ -1,6 +1,6 @@
 # Conversion Extension Device: Convert a Boolean to a String
 
-In this example you will learn how to create a device where the stored values and the UI state represent a conversion from a boolean (true/false) value to it's string ("true", "false") so you can use word comparisons.
+In this example you will learn how to create a device where the stored values and the UI state represent a conversion from a boolean (true/false) value to any string you want (i.e., when True the value is "YES!!").
 
 ## Device Configuration
 
