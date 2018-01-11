@@ -24,8 +24,7 @@ This device will detect if you have a valid voice controlled HA system and enabl
 
 ## Conversion Extension
 The following conversions can be performed by Device Extensions by referencing a variable or a device state, property or configuration and then performing one of the following conversions:
-* Fahrenheit to Celsius
-* Celsius to Fahrenheit
+* [Fahrenheit to Celsius / Celsius to Fahrenheit](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Celcius-to-Fahrenheit)
 * Device State to Boolean Value
 * Date and Time to Elapsed Minutes
 * Boolean Value to String
@@ -72,7 +71,7 @@ Once created you can have the Indigo device list represent any of the following 
 
 ## Thermostat Extension
 
-Using any valid Indigo thermostat device, either native or from a plugin, the following new abilities are provided to you:
+Using any valid Indigo thermostat device, either native or from a plugin, the following new abilities are provided to you when using the [Thermostat Extension](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Extension:-Thermostat):
 
 * Represent temperature in F or C regardless of the "Parent" thermostat
 * Have up to four presets that can be called to set the heat point, cool point, HVAC mode and fan
@@ -97,7 +96,7 @@ Once created you can have the Indigo device list represent any of the following 
 
 ## Irrigation Controller Extension
 
-Using any valid Indigo irrigation controller device, either native or from a plugin, the following new abilities are provided to you:
+Using any valid Indigo irrigation controller device, either native or from a plugin, the following new abilities are provided to you when using the [Irrigation Extension](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Extension:-Irrigation):
 
 * Automatic rain control (turn off when rain is detected) using any Indigo device, including all weather devices, with the ability to either stop the running schedule or pause it until the selected device no longer reports a rain condition
 * Automatically resume a paused schedule and pick up right where it left off
@@ -112,7 +111,7 @@ Once created you can have the Indigo device list represent any of the following 
 
 ## URL Extension
 
-This extension allows you to treat a URL as an on/off device in Indigo by allowing you to:
+The [URL Extension](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Extension:-URL) allows you to treat a URL as an on/off device in Indigo by allowing you to:
 
 * Use a URL for an ON command
 * Use a URL for an OFF command
