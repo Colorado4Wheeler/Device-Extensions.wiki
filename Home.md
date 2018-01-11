@@ -6,3 +6,5 @@ Most notably Device Extensions performs the following functions:
 * Represent an alternative device state in the Indigo user interface
 * Wrap devices in order to manipulate some or all of the standard device functions or data
 * Wrap and Alias devices to work with voice controlled home automation systems such as HomeKit (via [Homebridge Buddy](https://github.com/Colorado4Wheeler/Homebridge)), Amazon Echo (via [Alexa Hue Bridge](https://github.com/IndigoDomotics/alexa-hue-bridge)) or Google Assistant (TBD).
+
+The plugin works by creating a device and then referencing other devices, variables and action groups from the configuration options and selecting the operation that you need it to perform, thus creating a new device with a new device state and new device functions - thereby extending the original referenced device.
