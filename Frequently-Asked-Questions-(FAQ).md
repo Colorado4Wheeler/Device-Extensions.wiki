@@ -2,6 +2,10 @@
 
 Device Extensions has been around for a while and it's fairly easy to use and well documented, but that doesn't mean that some folks may still have questions.  As more of these instances pop up I'll try to document them here for clarity.
 
+### Where do I get support if I need it?
+
+If you need help with Device Extensions you should use the [Device Extensions forum on the Indio site](http://forums.indigodomo.com/viewforum.php?f=197) rather than using the issues system here since many users of this plugin don't have Git accounts or are unsure how to manage issues via Git.
+
 ### Why does it use so much memory?
 
 It doesn't really use much memory, generally between 20MB and 60MB, depending on how many plugins you have installed.  You'll see many smaller plugins use 15MB, so our plugin really isn't massive at all.  One of the reasons it uses so much memory is because it provides functionality that is generally **only** found in native Indigo functions, such as being able to call any action of any other plugin.  The only way to achieve this is to read through all of the information of each of your enabled plugins and store that all in memory so that we know when you ask to, for instance, tell your SecuritySpy plugin to send Front Camera to Preset 5 that we can do that, otherwise you would have to do that all in an action group and then have Device Extensions call the action group, thereby creating two Indigo objects instead of one.
