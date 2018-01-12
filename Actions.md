@@ -18,7 +18,7 @@ This is currently the only action available for conversion actions and allows fo
 
 ## Thermostat Actions
 
-Some of these actions have since been incorporated into Indigo natively and you may no longer need to use Device Extensions for.  To get an idea of how single button actions can enhance your control pages take a look at the Room-O-Matic page for thermostat controls and you can see how the actions allow us to have a minimal control page design with maximum functionality.
+Some of these actions have since been incorporated into Indigo natively and you may no longer need to use Device Extensions for.  To get an idea of how single button actions can enhance your control pages take a look at the [Room-O-Matic](http://forums.indigodomo.com/viewtopic.php?f=193&t=14371) page for thermostat controls and you can see how the actions allow us to have a minimal control page design with maximum functionality.
 
 ![](https://github.com/Colorado4Wheeler/Device-Extensions/raw/master/images/rom-comfort-master.jpg)
 
