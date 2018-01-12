@@ -24,7 +24,7 @@ Instead of extending a device, this allows you to wrap a device and completely c
 
 ### Voice Controlled Home Automation (i.e., Siri or Alexa)
 
-This device will detect if you have a valid voice controlled HA system and enable you to attach to supported systems.  Currently you can only attach to Homebridge Buddy for HomeKit.
+This device will detect if you have a valid voice controlled HA system and enable you to attach to supported systems.  Currently you can only attach to [Homebridge Buddy for HomeKit](http://www.indigodomo.com/pluginstore/31/).
 
 ## Conversion Extension
 The following conversions can be performed by Device Extensions by referencing a variable or a device state, property or configuration and then performing one of the following conversions:
