@@ -7,6 +7,10 @@ Convert the value of any device state, attribute or property - including all wea
 * Daily Low Humidity
 * Is It Raining?
 
+## Support For Device Extensions
+
+If you need help with Device Extensions you should use the [Device Extensions forum on the Indio site](http://forums.indigodomo.com/viewforum.php?f=197) rather than using the issues system here since many users of this plugin don't have Git accounts or are unsure how to manage issues via Git.
+
 ## Device State For UI
 Once created you can have the Indigo device list represent any of the following as the device state:
 
