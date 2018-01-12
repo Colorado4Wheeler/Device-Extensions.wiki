@@ -4,11 +4,17 @@ One of the primary features of Device Extensions was to enhance control pages, s
 
 ![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/actions-list.png)
 
+
+***
+
 ## Conversion Actions
 
 ### Force Off
 
 This is currently the only action available for conversion actions and allows for you to force a state to off without issuing and "off command".  This is handy for URL devices that don't report their status back, you can force them to an off state at a scheduled time to ensure the state of your device is at least somewhat similar to the device being referenced.
+
+
+***
 
 ## Thermostat Actions
 
@@ -29,6 +35,9 @@ This lets you turn your HVAC mode on and off, handy if you want to have a single
 ### Toggle Presets
 
 You can toggle your thermostat presets 1-4 on and off as needed with a single action.
+
+
+***
 
 ## Irrigation Actions
 
