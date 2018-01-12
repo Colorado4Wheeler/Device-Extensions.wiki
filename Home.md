@@ -25,17 +25,17 @@ This device will detect if you have a valid voice controlled HA system and enabl
 ## Conversion Extension
 The following conversions can be performed by Device Extensions by referencing a variable or a device state, property or configuration and then performing one of the following conversions:
 
-* [Fahrenheit to Celsius and Celsius to Fahrenheit](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Celcius-to-Fahrenheit)
-* [Device State to Boolean Value](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-State-or-Variable-to-Boolean)
-* [Date and Time to Elapsed Minutes](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Date-&-Time-to-Elapsed-Minutes)
-* [Boolean Value to String](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Boolean-to-String)
-* [Boolean Type to Boolean Type](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Boolean-Types) (see below)
-* [Value Is Always True or Always False](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Always-True-or-False)
-* [Value to String With Ability To Trim String](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-To-String-and-Trim-Result)
-* Date and Time Reformatting (from any Python format to any Python format)
-* Strings to Numbers
-* Strings to Cased Strings (mixed, proper, lower, upper)
-* [LUX Value to Human Readable Word](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-LUX-to-Word)
+* [Fahrenheit to Celsius and Celsius to Fahrenheit](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion-Devices#temperature-conversions-celsius-to-fahrenheit-or-fahrenheit-to-celsius)
+* [Device State to Boolean Value](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion-Devices#device-state-or-variable-to-boolean)
+* [LUX Value to Human Readable Word](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion-Devices#convert-a-lux-value-to-a-word)
+* [Date and Time to Elapsed Minutes](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion-Devices#convert-a-date-and-time-value-to-elapsed-minutes)
+* [Boolean Value to String](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion-Devices#convert-a-boolean-to-a-string)
+* [Boolean Type to Boolean Type](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion-Devices#convert-between-boolean-types)
+* [Value Is Always True or Always False](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion-Devices#device-that-is-always-is-true-or-always-is-false)
+* [Value to String With Ability To Trim String](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion-Devices#convert-to-string-and-optionally-trim-result)
+* [Date and Time Reformatting (from any Python format to any Python format)](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion-Devices#convert-between-date-formats)
+* [Strings to Numbers](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion-Devices#convert-string-to-a-number)
+* [Strings to Cased Strings (mixed, proper, lower, upper)](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion-Devices#convert-string-to-cased-string)
 
 ### Boolean Type Conversions
 Because of the [variety of ways that Indigo can represent a boolean value](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Boolean-Types#indigo-device-boolean-wording-variations), the following conversions can be made:
