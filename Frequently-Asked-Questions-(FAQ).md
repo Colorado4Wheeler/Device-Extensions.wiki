@@ -8,7 +8,7 @@ It doesn't really use much memory, generally between 20MB and 60MB, depending on
 
 Again, this isn't really much memory to speak of when you consider that you are likely running Indigo on at least 4GB of memory.
 
-To see what this means take a look at the following selection list for a lock, it's more than just Python variable state names, it's a very Indigo native looking format of states and properties you can choose from, making Device Extensions much friendlier than many other plugins:
+To see what this means take a look at the following selection list for a lock that Device Extensions presents to you when you select the state or property you want to access, it's more than just Python variable state names, it's a very Indigo native looking format of states and properties you can choose from, making Device Extensions much friendlier than many other plugins:
 
 ![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/devices-native-properties.png)
 
