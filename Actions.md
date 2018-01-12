@@ -4,6 +4,9 @@ One of the primary features of Device Extensions was to enhance control pages, s
 
 ![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/actions-list.png)
 
+## Support For Device Extensions
+
+If you need help with Device Extensions you should use the [Device Extensions forum on the Indio site](http://forums.indigodomo.com/viewforum.php?f=197) rather than using the issues system here since many users of this plugin don't have Git accounts or are unsure how to manage issues via Git.
 
 ***
 
