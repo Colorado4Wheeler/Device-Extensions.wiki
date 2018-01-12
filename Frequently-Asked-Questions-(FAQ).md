@@ -1,6 +1,6 @@
 # Device Extensions FAQ
 
-Device Extensions has been around for a while and it's fairly easy to use and well documented, but that doesn't mean that some folks may still have questions.  As we get more of these instances we'll try to document them here for clarity.
+Device Extensions has been around for a while and it's fairly easy to use and well documented, but that doesn't mean that some folks may still have questions.  As more of these instances pop up I'll try to document them here for clarity.
 
 ### Why does it use so much memory?
 
@@ -18,6 +18,6 @@ Most plugins that do nothing until called will take 0.1% of your CPU (bear in mi
 
 Consider what Device Extensions is doing, it's monitoring the state of many other devices so it can convert the data on those the devices or variables the instant it changes.  This type of active monitoring means that, even at idle, every time a change on ANY device in Indigo is performed that Device Extensions is notified of that change so it can decide if it's important or not (it's at this time you might see a larger 1.9% spike).
 
-We've engineered the plugin to be as efficient as possible, we have a large library that filters out all the extra traffic and only goes active for devices that you are referencing and the data on those devices that you are manipulating and we do that in a fraction of a second.
+I've engineered the plugin to be as efficient as possible, I have a large library that filters out all the extra traffic and only goes active for devices that you are referencing and the data on those devices that you are manipulating and it is done in a fraction of a second.
 
 What all of this means is that you'll be running 0.4% of your 200% processor time listening for events and then perhaps jump to 2% when an interesting message comes in and maybe up to 5% if heavy processing is needed.  It would take a LOT of processing to happen to jump to 5%.
