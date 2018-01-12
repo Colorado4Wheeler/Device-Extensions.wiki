@@ -2,6 +2,8 @@
 
 One of the primary features of Device Extensions was to enhance control pages, so there are a number of actions that you can invoke from Indigo dialogs and control pages.
 
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/actions-list.png)
+
 ## Conversion Actions
 
 ### Force Off
