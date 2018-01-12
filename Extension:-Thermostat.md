@@ -8,6 +8,10 @@ Using any valid Indigo thermostat device, either native or from a plugin, the fo
 * Auto preset time out allowing you to use a preset and have it return to where it started at the end of the time out
 * Means to toggle the HVAC mode on and off with a single action in a control page
 
+## Support For Device Extensions
+
+If you need help with Device Extensions you should use the [Device Extensions forum on the Indio site](http://forums.indigodomo.com/viewforum.php?f=197) rather than using the issues system here since many users of this plugin don't have Git accounts or are unsure how to manage issues via Git.
+
 ## Device State For UI
 Once created you can have the Indigo device list represent any of the following as the device state:
 
