@@ -16,9 +16,13 @@ If you need help with Device Extensions you should use the [Device Extensions fo
 
 ## Indigo Thermostat UI Functionality
 
-This device is dynamic, if you choose to wrap a thermostat then you will have all the controls on this thermostat that you have on that and you will be missing any controls as well.  When you define alternative data sources and actions it will dynamically alter the UI functionality of the device.  For example, lets say you don't wrap a thermostat and only use this to display the temperature of another sensor, then you will not have UI buttons to alter the set points, HVAC mode or fan modes but if you then add those functions from some other device the buttons will appear in the UI.
+This device is dynamic, if you choose to wrap a thermostat then you will have all the controls on this thermostat that you have on that and you will be missing any controls as well.  When you define alternative data sources and actions it will dynamically alter the UI functionality of the device.  For example, lets say you don't wrap a thermostat and only use this to display the temperature of another sensor, then you will not have UI buttons to alter the set points, HVAC mode or fan modes: 
 
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/wrapper-thermostat-indigo-ui-partial.png)
 
+But if you then add those functions from some other device the buttons will appear in the UI.
+
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/wrapper-thermostat-indigo-ui-full.png)
 
 ## Device State For UI
 
@@ -34,4 +38,11 @@ The device state will (currently) be the value of the temperature input.  It is 
 6. Clear Option Setting: If you no longer want to override that particular data set or function you can clear it and that data or function will pass through to the wrapped thermostat if selected or ignored if not
 7. Icon When Idle: The default is to let Indigo automatically determine the icon but you can use any Indigo icon for the status
 
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/extension-irrigation.png)
+### Wrap Thermostat
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/wrapper-thermostat-wrap.png)
+
+### Temperature Source
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/wrapper-thermostat-temperature.png)
+
+### Humidity Source
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/wrapper-thermostat-humidity.png)
