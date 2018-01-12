@@ -52,7 +52,7 @@ Because of the [variety of ways that Indigo can represent a boolean value](https
 
 ## Weather Extension
 
-Use the [Weather Extension](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Weather-Extension) to convert the value of any device state, attribute or property - including all weather plugin devices - to track and represent the following:
+Use the [Weather Extension](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Extension:-Weather) to convert the value of any device state, attribute or property - including all weather plugin devices - to track and represent the following:
 
 * Daily High Temperature
 * Daily Low Temperature
