@@ -24,21 +24,22 @@ This device will detect if you have a valid voice controlled HA system and enabl
 
 ## Conversion Extension
 The following conversions can be performed by Device Extensions by referencing a variable or a device state, property or configuration and then performing one of the following conversions:
-* [Fahrenheit to Celsius / Celsius to Fahrenheit](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Celcius-to-Fahrenheit)
-* Device State to Boolean Value
-* Date and Time to Elapsed Minutes
-* Boolean Value to String
-* Boolean Type to Boolean Type (see below)
-* Value is always True
-* Value is always False
-* Convert Value to a String
-* Trim String Values
+
+* [Fahrenheit to Celsius and Celsius to Fahrenheit](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Celcius-to-Fahrenheit)
+* [Device State to Boolean Value](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-State-or-Variable-to-Boolean)
+* [Date and Time to Elapsed Minutes](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Date-&-Time-to-Elapsed-Minutes)
+* [Boolean Value to String](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Boolean-to-String)
+* [Boolean Type to Boolean Type](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Boolean-Types) (see below)
+* [Value Is Always True or Always False](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Always-True-or-False)
+* [Value to String With Ability To Trim String](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-To-String-and-Trim-Result)
 * Date and Time Reformatting (from any Python format to any Python format)
 * Strings to Numbers
 * Strings to Cased Strings (mixed, proper, lower, upper)
+* [LUX Value to Human Readable Word](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-LUX-to-Word)
 
 ### Boolean Type Conversions
-Because of the variety of ways that Indigo can represent a boolean value, the following conversions can be made:
+Because of the [variety of ways that Indigo can represent a boolean value](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-Boolean-Types#indigo-device-boolean-wording-variations), the following conversions can be made:
+
 * True/False
 * Yes/No
 * Open/Closed
