@@ -155,3 +155,56 @@ In this example you will learn how to create a device where the stored values an
 9. You can use a combination of all the fields to extract the "center" value of a string, if you trim the first 2 and last 3 characters from the phrase "The big brown fox" you end up with "e big brown "
 
 ![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/convert-string-and-trim.png)
+
+
+***
+
+## Convert Between Date Formats
+
+In this example you will learn how to create a device where the stored values and the UI state represent a conversion from any date format to any other date format.
+
+### Device Configuration
+
+1. Select Use Device to use a device state or deselect it to use a variable value
+2. Device: Any Indigo device
+3. Variable: Any Indigo variable
+4. State: Any state you want to convert
+5. Input Format: The Python format of the date you are reading (what you see in the screenshot is the default for almost all Indigo dates)
+6. Output Format: The Python format you want to convert this to
+
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/convert-between-date-formats.png)
+
+
+***
+
+## Convert String to a Number
+
+In this example you will learn how to create a device where the stored values and the UI state represent a conversion from any string that contains numbers that you want to extract and turn that result into an integer or decimal (float) number.
+
+### Device Configuration
+
+1. Select Use Device to use a device state or deselect it to use a variable value
+2. Device: Any Indigo device
+3. Variable: Any Indigo variable
+4. State: Any state you want to convert
+5. Remove beginning characters: Takes this many characters off the start of the string, so taking 5 characters off the string "The big brown fox jumps" becomes "ig brown fox jumps" instead
+6. Remove end characters: Takes this many characters from the end of the string
+7. You can use a combination of all the fields to extract the "center" value of a string, if you trim the first 2 and last 3 characters from the phrase "The big brown fox" you end up with "e big brown "
+
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/convert-string-to-number.png)
+
+
+***
+
+## Convert String To Cased String
+
+In this example you will learn how to create a device where the stored values and the UI state represent a conversion from any string to a string that has capitalization in the fashion you require.
+
+### Device Configuration
+
+1. Select Use Device to use a device state or deselect it to use a variable value
+2. Device: Any Indigo device
+3. Variable: Any Indigo variable
+4. Convert To: Convert the string to all upper, all lower, title case (first letter of each word) or proper case (first letter of first word)
+
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/convert-string-to-cased-string.png)
