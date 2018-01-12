@@ -4,8 +4,8 @@ Conversion devices allow you to manipulate values from other devices or variable
 
 The following conversions are possible:
 
-
 * [Fahrenheit to Celsius and Celsius to Fahrenheit](#temperature-conversions-celsius-to-fahrenheit-or-fahrenheit-to-celsius)
+* [Device State to Boolean Value](#device-state-or-variable-to-boolean)
 * [LUX Value to Human Readable Word](#convert-a-lux-value-to-a-word)
 * [Date and Time to Elapsed Minutes](#convert-a-date-and-time-value-to-elapsed-minutes)
 * [Boolean Value to String](#convert-a-boolean-to-a-string)
@@ -15,17 +15,6 @@ The following conversions are possible:
 * [Date and Time Reformatting (from any Python format to any Python format)](#convert-between-date-formats)
 * [Strings to Numbers](#convert-string-to-a-number)
 * [Strings to Cased Strings (mixed, proper, lower, upper)](#convert-string-to-cased-string)
-
-* [Device State to Boolean Value](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion:-State-or-Variable-to-Boolean)
-
-
-
-
-
-
-
-
-
 
 ### Changing Your Indigo User Interface
 
