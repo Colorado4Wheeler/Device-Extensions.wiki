@@ -1,0 +1,47 @@
+# Device Extension Actions
+
+One of the primary features of Device Extensions was to enhance control pages, so there are a number of actions that you can invoke from Indigo dialogs and control pages.
+
+## Conversion Actions
+
+### Force Off
+
+This is currently the only action available for conversion actions and allows for you to force a state to off without issuing and "off command".  This is handy for URL devices that don't report their status back, you can force them to an off state at a scheduled time to ensure the state of your device is at least somewhat similar to the device being referenced.
+
+## Thermostat Actions
+
+Some of these actions have since been incorporated into Indigo natively and you may no longer need to use Device Extensions for.
+
+### Toggle Fan
+
+You can toggle your fan between auto and on, eliminating the need for two different buttons or actions to complete the task.
+
+### Toggle Heating/Cooling Set Mode
+
+This is more of an internal routine that allows you to use the Increase/Decrease Set Mode Setpoint to adjust your cooling or heating set points with a single set of controls.
+
+### Toggle System On/Off
+
+This lets you turn your HVAC mode on and off, handy if you want to have a single button or action that will turn on your AC or furnace for a little while but be able to turn it all off and not continuously heat or cool your space.
+
+### Toggle Presets
+
+You can toggle your thermostat presets 1-4 on and off as needed with a single action.
+
+## Irrigation Actions
+
+Just like thermostats, these are intended to give you single button or action execution to accomplish more complex things.
+
+### Toggle Zone 1-8 On/off
+
+Single action/button option to turn on and off any zone in your irrigation system.
+
+### Turn On Zone
+
+Turn on any zone by the zone number.
+
+### Quick Pause Schedule
+
+Will pause your irrigation for a user defined period of time, this is handy if you want to stop your sprinklers for just a few minutes to allow for a delivery or to adjust a sprinkler head.  This is not limited to just a few minutes, you can determine how long you want to pause for.  
+
+It should be noted that this is still experimental.
