@@ -5,6 +5,10 @@ Using any valid Indigo irrigation controller device, either native or from a plu
 * Automatic rain control (turn off when rain is detected) using any Indigo device, including all weather devices, with the ability to either stop the running schedule or pause it until the selected device no longer reports a rain condition
 * Automatically resume a paused schedule and pick up right where it left off
 
+## Support For Device Extensions
+
+If you need help with Device Extensions you should use the [Device Extensions forum on the Indio site](http://forums.indigodomo.com/viewforum.php?f=197) rather than using the issues system here since many users of this plugin don't have Git accounts or are unsure how to manage issues via Git.
+
 ## Device State For UI
 Once created you can have the Indigo device list represent any of the following as the device state:
 
