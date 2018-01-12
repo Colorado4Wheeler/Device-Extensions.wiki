@@ -8,6 +8,10 @@ It doesn't really use much memory, generally between 20MB and 60MB, depending on
 
 Again, this isn't really much memory to speak of when you consider that you are likely running Indigo on at least 4GB of memory.
 
+To see what this means take a look at the following selection list for a lock, it's more than just Python variable state names, it's a very Indigo native looking format of states and properties you can choose from, making Device Extensions much friendlier than many other plugins:
+
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/devices-native-properties.png)
+
 ### Why is the CPU utilization higher than other plugins?
 
 Most plugins that do nothing until called will take 0.1% of your CPU (bear in mind that on a Mac if you have 2 CPU's that you can use 200% CPU, so 1/20th of a percent is tiny) but Device Extensions will use 0.3% to 0.4% when idle and 0.4% to 1.9% when active.  Once again, this is NOT a lot of CPU time.
