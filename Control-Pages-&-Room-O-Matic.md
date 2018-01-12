@@ -8,7 +8,7 @@ If you were using the Acme Future Home C-Panel System then you can discontinue t
 
 ### One-Touch Set Points (Smart Setpoints)
 
-A lot of what drove me to write this plugin is the ability to use control pages the way I want to use them and, in some cases, to use the Room-O-Matic in the way that I always envisioned it. 
+A lot of what drove me to write this plugin is the ability to use control pages the way I want to use them and, in some cases, to use the [Room-O-Matic](http://forums.indigodomo.com/viewtopic.php?f=193&t=14371) in the way that I always envisioned it. 
 
 The Smart Setpoint was designed with ROM in mind. On ROM I have a single LED display and a single set of Increase/Decrease buttons. My need was to use that single display and single set of buttons to change BOTH the heat setpoint and the cool setpoint on my thermostat and have the display show the correct thing. Smart Setpoint is designed around being able to do more with less, so it also gives the ability to turn the system on and off with a single button, turn the fan from always on to auto on with a single button, change presets with a single button and have a toggle to switch my "increase/decrease" buttons to change either the heat or cool setpoint depending on if the "Set Mode" toggle is true or false.
 
