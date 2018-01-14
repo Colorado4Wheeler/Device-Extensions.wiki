@@ -13,7 +13,7 @@ The plugin works by creating a device and then referencing other devices, variab
 
 If you need help with Device Extensions you should use the [Device Extensions forum on the Indio site](http://forums.indigodomo.com/viewforum.php?f=197) rather than using the issues system here since many users of this plugin don't have Git accounts or are unsure how to manage issues via Git.
 
-## Thermostat Wrapper (Available in Interim Release)
+## Thermostat Wrapper (Introduced in 2.0.4)
 
 Instead of extending a device, this new [Thermostat Wrapper](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Wrapper:-Thermostat) allows you to wrap a device and completely change how it works or simply create a one-off device not attached to any other thermostat device for your voice controlled automation.  It will work with any built-in or third party thermostat device and gives you the ability to:
 
@@ -21,6 +21,9 @@ Instead of extending a device, this new [Thermostat Wrapper](https://github.com/
 * Override the temperature value from any device state, device property or device attribute as well as any variable value so long as the value is a number
 * Override the humidity value from any device state, device property or device attribute as well as any variable value so long as the value is a number
 * Allow Indigo to specify the device icon or select from any Indigo device icon you wish to use in the UI
+
+## Color Hue Extension (Introduced in 2.0.5)
+
 
 ### Voice Controlled Home Automation (i.e., Siri or Alexa)
 
