@@ -24,6 +24,7 @@ Instead of extending a device, this new [Thermostat Wrapper](https://github.com/
 
 ## Color Hue Extension (Introduced in 2.0.5)
 
+An extension of the built in virtual device groups, this device group is designed specifically for RGBW Hue bulbs and allows you to have full control over the general function and color of all devices in the group.
 
 ### Voice Controlled Home Automation (i.e., Siri or Alexa)
 
