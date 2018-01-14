@@ -55,6 +55,8 @@ Using in the Indigo dialogs:
 
 In this example you will learn how to create a device where the stored values and the UI state represent a conversion from Celsius to Fahrenheit or Fahrenheit to Celsius.
 
+**Introduced In:** Version 1.x
+
 ### Device Configuration
 
 1. Select Use Device to use a device state or deselect it to use a variable value
@@ -73,6 +75,8 @@ In this example you will learn how to create a device where the stored values an
 
 In this example you will learn how to create a device where the stored values and the UI state represent a conversion from any Indigo device state to a boolean (true/false) value.
 
+**Introduced In:** Version 1.x
+
 ### Device Configuration
 
 1. Select Use Device to use a device state or deselect it to use a variable value
@@ -89,6 +93,8 @@ In this example you will learn how to create a device where the stored values an
 ## Convert a LUX Value to a Word
 
 In this example you will learn how to create a device where the stored values and the UI state represent a conversion from any LUX representation to a phase of what that LUX actually means in human-readable terms.
+
+**Introduced In:** Version 1.x, Updated in 2.0.5
 
 ### Device Configuration
 
@@ -107,6 +113,8 @@ In this example you will learn how to create a device where the stored values an
 
 In this example you will learn how to create a device where the stored values and the UI state represent a conversion from any date and time stored in a device state or a variable and show how many minutes have elapsed since that time.
 
+**Introduced In:** Version 1.x
+
 ### Device Configuration
 
 1. Select Use Device to use a device state or deselect it to use a variable value
@@ -122,6 +130,8 @@ In this example you will learn how to create a device where the stored values an
 ## Convert a Boolean to a String
 
 In this example you will learn how to create a device where the stored values and the UI state represent a conversion from a boolean (true/false) value to any string you want (i.e., when True the value is "YES!!").
+
+**Introduced In:** Version 1.x
 
 ### Device Configuration
 
@@ -139,6 +149,8 @@ In this example you will learn how to create a device where the stored values an
 ## Convert Between Boolean Types
 
 In this example you will learn how to create a device where the stored values and the UI state represent a conversion from one boolean type to another (i.e., True to Open or False to Closed).  The types are the same types used by Indigo in their various forms.
+
+**Introduced In:** Version 1.x
 
 ### Device Configuration
 
@@ -160,7 +172,9 @@ In this example you will learn how to create a device where the stored values an
 
 ## Device That Is Always Is True or Always Is False
 
-In this example you will learn how to create a device where the stored values and the UI state represent a static conversion so that something is always True or always False.  
+In this example you will learn how to create a device where the stored values and the UI state represent a static conversion so that something is always True or always False. 
+
+**Introduced In:** Version 1.x 
 
 ### Device Configuration
 
@@ -172,6 +186,8 @@ In this example you will learn how to create a device where the stored values an
 ## Convert to String and Optionally Trim Result
 
 In this example you will learn how to create a device where the stored values and the UI state represent a conversion from a string value where you have trimmed any portion of the beginning or ending of the string.  The trimming doesn't have to be limited to white space, it will count in the number of characters configured.
+
+**Introduced In:** Version 1.x
 
 ### Device Configuration
 
@@ -194,6 +210,8 @@ In this example you will learn how to create a device where the stored values an
 
 In this example you will learn how to create a device where the stored values and the UI state represent a conversion from any date format to any other date format.
 
+**Introduced In:** Version 1.x
+
 ### Device Configuration
 
 1. Select Use Device to use a device state or deselect it to use a variable value
@@ -211,6 +229,8 @@ In this example you will learn how to create a device where the stored values an
 ## Convert String to a Number
 
 In this example you will learn how to create a device where the stored values and the UI state represent a conversion from any string that contains numbers that you want to extract and turn that result into an integer or decimal (float) number.
+
+**Introduced In:** Version 1.x
 
 ### Device Configuration
 
@@ -230,6 +250,8 @@ In this example you will learn how to create a device where the stored values an
 ## Convert String To Cased String
 
 In this example you will learn how to create a device where the stored values and the UI state represent a conversion from any string to a string that has capitalization in the fashion you require.
+
+**Introduced In:** Version 1.x
 
 ### Device Configuration
 
