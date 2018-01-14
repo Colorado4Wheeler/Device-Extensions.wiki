@@ -16,6 +16,13 @@ If you need help with Device Extensions you should use the [Device Extensions fo
 
 This is currently the only action available for conversion actions and allows for you to force a state to off without issuing and "off command".  This is handy for URL devices that don't report their status back, you can force them to an off state at a scheduled time to ensure the state of your device is at least somewhat similar to the device being referenced.
 
+**Introduced In:** Version 1.x
+
+### Speak To Specific Airfoil Speaker
+
+This action gives you the ability to connect to any Airfoil speaker, have it speak a phrase and then disconnect.  Handy if you want to direct notifications to different speakers in different rooms or different speakers for different notifications rather than just what is currently and default connected.
+
+**Introduced In:** Version 2.1.0
 
 ***
 
