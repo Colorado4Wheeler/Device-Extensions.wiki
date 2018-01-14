@@ -6,6 +6,8 @@ The wrapper concept is that you can optionally select any thermostat in Indigo t
 
 This was primarily designed as a way to get temperature sensor data to pass through to HomeKit since Homebridge-Indigo/Homebridge Buddy does not yet support independent temperature sensors.  While it shows in HomeKit as a thermostat, the desired result was achieved since the thermostat reads the temperature from the sensor.
 
+**Introduced In:** Version 2.0.4
+
 ## Device In Interim Release
 
 The device is still being developed and so it was added to an interim release, meaning if you don't download it from Git and install it then you won't see this new device.
