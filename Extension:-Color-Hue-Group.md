@@ -2,7 +2,7 @@
 
 An extension of the built in virtual device groups, this device group is designed specifically for RGBW Hue bulbs and allows you to have full control over the general function and color of all devices in the group.
 
-**Introduced In:** Version 2.0.5
+**Introduced In:** Version 2.1.0
 
 ## Support For Device Extensions
 
