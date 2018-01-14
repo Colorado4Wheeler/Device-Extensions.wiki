@@ -8,10 +8,6 @@ An extension of the built in virtual device groups, this device group is designe
 
 If you need help with Device Extensions you should use the [Device Extensions forum on the Indio site](http://forums.indigodomo.com/viewforum.php?f=197) rather than using the issues system here since many users of this plugin don't have Git accounts or are unsure how to manage issues via Git.
 
-## Device State For UI
-
-The device state of this device will mimic any RGBW device in Indigo and all controls will pass through to the member devices.
-
 ## HomeKit / Homebridge Buddy Integration
 
 This device is fully integrated into the [Homebridge Buddy](http://www.indigodomo.com/pluginstore/31/) plugin and utilizes the Homebridge Buddy 3rd Party API to allow you to integrate directly into HomeKit.  To integrate this device:
@@ -21,6 +17,10 @@ This device is fully integrated into the [Homebridge Buddy](http://www.indigodom
 3. Select the type of device you want this to be in HomeKit
 
 Now this device will automatically be monitored in Homebridge Buddy and any changes you make to it will save through to your Homebridge configuration.  This eliminates the need to include this device in the Homebridge Buddy server configuration.  To remove this from Homebridge/HomeKit simply uncheck the "Enable for HomeKit" checkbox.
+
+## Device State For UI
+
+The device state of this device will mimic any RGBW device in Indigo and all controls will pass through to the member devices.
 
 ## Device Configuration
 
