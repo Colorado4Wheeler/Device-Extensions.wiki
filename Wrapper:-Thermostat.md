@@ -16,6 +16,16 @@ The device is still being developed and so it was added to an interim release, m
 
 If you need help with Device Extensions you should use the [Device Extensions forum on the Indio site](http://forums.indigodomo.com/viewforum.php?f=197) rather than using the issues system here since many users of this plugin don't have Git accounts or are unsure how to manage issues via Git.
 
+## HomeKit / Homebridge Buddy Integration
+
+This device is fully integrated into the [Homebridge Buddy](http://www.indigodomo.com/pluginstore/31/) plugin and utilizes the Homebridge Buddy 3rd Party API to allow you to integrate directly into HomeKit.  To integrate this device:
+
+1. Check the box "Enable for HomeKit"
+2. Select the Homebridge Buddy server to attach this device to
+3. Select the type of device you want this to be in HomeKit
+
+Now this device will automatically be monitored in Homebridge Buddy and any changes you make to it will save through to your Homebridge configuration.  This eliminates the need to include this device in the Homebridge Buddy server configuration.  To remove this from Homebridge/HomeKit simply uncheck the "Enable for HomeKit" checkbox.
+
 ## Indigo Thermostat UI Functionality
 
 This device is dynamic, if you choose to wrap a thermostat then you will have all the controls on this thermostat that you have on that and you will be missing any controls as well.  When you define alternative data sources and actions it will dynamically alter the UI functionality of the device.  For example, lets say you don't wrap a thermostat and only use this to display the temperature of another sensor, then you will not have UI buttons to alter the set points, HVAC mode or fan modes: 
