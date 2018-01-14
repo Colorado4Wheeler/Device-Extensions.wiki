@@ -7,6 +7,8 @@ This extension allows you to treat a URL as an on/off device in Indigo by allowi
 * Use a URL for a TOGGLE command
 * Force off a device if the ability to auto detect it's on state isn't possible
 
+**Introduced In:** Version 1.x
+
 ## Support For Device Extensions
 
 If you need help with Device Extensions you should use the [Device Extensions forum on the Indio site](http://forums.indigodomo.com/viewforum.php?f=197) rather than using the issues system here since many users of this plugin don't have Git accounts or are unsure how to manage issues via Git.
