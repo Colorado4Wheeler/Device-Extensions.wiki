@@ -24,6 +24,8 @@ This action gives you the ability to connect to any Airfoil speaker, have it spe
 
 **Introduced In:** Version 2.1.0
 
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/action-airfoil-speak.png)
+
 ***
 
 ## Thermostat Actions
