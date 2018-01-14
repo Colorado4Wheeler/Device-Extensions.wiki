@@ -2,6 +2,8 @@
 
 An extension of the built in virtual device groups, this device group is designed specifically for RGBW Hue bulbs and allows you to have full control over the general function and color of all devices in the group.
 
+**Introducted In:** Version 2.0.5
+
 ## Support For Device Extensions
 
 If you need help with Device Extensions you should use the [Device Extensions forum on the Indio site](http://forums.indigodomo.com/viewforum.php?f=197) rather than using the issues system here since many users of this plugin don't have Git accounts or are unsure how to manage issues via Git.
