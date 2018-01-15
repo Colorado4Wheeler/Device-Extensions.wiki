@@ -21,6 +21,8 @@ You can include up to 10 variables and/or device states into your speech string.
 
 The Airfoil connect and disconnect is handy if you want to direct notifications to different speakers in different rooms or different speakers for different notifications rather than just what is currently and default connected.
 
+One of the primary reasons for creating this, considering there is another great plugin called [Announcements](https://github.com/DaveL17/Announcements) by DaveL17 is that Dave's plugin doesn't yet support Airfoil as an output source and that is is callable via an action rather than being a device.
+
 ## Thermostat Wrapper (Introduced in 2.0.4)
 
 Instead of extending a device, this new [Thermostat Wrapper](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Wrapper:-Thermostat) allows you to wrap a device and completely change how it works or simply create a one-off device not attached to any other thermostat device for your voice controlled automation.  It will work with any built-in or third party thermostat device and gives you the ability to:
