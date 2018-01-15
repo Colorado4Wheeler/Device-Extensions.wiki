@@ -34,7 +34,7 @@ Instead of extending a device, this new [Thermostat Wrapper](https://github.com/
 
 This device will detect if you have a valid voice controlled HA system and enable you to attach to supported systems.  Currently you can only attach to [Homebridge Buddy for HomeKit](http://www.indigodomo.com/pluginstore/31/).
 
-## Color Hue Extension (Introduced in 2.0.5)
+## Color Hue Extension (Introduced in 2.1.0)
 
 An extension of the built in virtual device groups, the [Color Hue Extension](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Extension:-Color-Hue-Group) is designed specifically for RGBW Hue bulbs and allows you to have full control over the general function and color of all devices in the group.
 
