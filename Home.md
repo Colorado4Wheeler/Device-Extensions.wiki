@@ -13,6 +13,14 @@ The plugin works by creating a device and then referencing other devices, variab
 
 If you need help with Device Extensions you should use the [Device Extensions forum on the Indio site](http://forums.indigodomo.com/viewforum.php?f=197) rather than using the issues system here since many users of this plugin don't have Git accounts or are unsure how to manage issues via Git.
 
+## Extended Speech Action (Introduced in 2.1.0)
+
+The action gives you the ability to connect to your system output or any Airfoil speaker, have it speak a phrase and then disconnect.  
+
+You can include up to 10 variables and/or device states into your speech string.
+
+The Airfoil connect and disconnect is handy if you want to direct notifications to different speakers in different rooms or different speakers for different notifications rather than just what is currently and default connected.
+
 ## Thermostat Wrapper (Introduced in 2.0.4)
 
 Instead of extending a device, this new [Thermostat Wrapper](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Wrapper:-Thermostat) allows you to wrap a device and completely change how it works or simply create a one-off device not attached to any other thermostat device for your voice controlled automation.  It will work with any built-in or third party thermostat device and gives you the ability to:
