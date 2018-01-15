@@ -26,6 +26,8 @@ You can include up to 10 variables and/or device states into your speech string.
 
 The Airfoil connect and disconnect is handy if you want to direct notifications to different speakers in different rooms or different speakers for different notifications rather than just what is currently and default connected.
 
+One of the primary reasons for creating this, considering there is another great plugin called [Announcements](https://github.com/DaveL17/Announcements) by DaveL17 is that Dave's plugin doesn't yet support Airfoil as an output source and that is is callable via an action rather than being a device.
+
 **Introduced In:** Version 2.1.0
 
 ![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/action-extended-speech-1.png)
