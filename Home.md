@@ -15,7 +15,7 @@ If you need help with Device Extensions you should use the [Device Extensions fo
 
 ## Extended Speech Action (Introduced in 2.1.0)
 
-The action gives you the ability to connect to your system output or any Airfoil speaker, have it speak a phrase and then disconnect.  
+The [Extended Speech Action](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Actions#extended-speech) gives you the ability to connect to your system output or any Airfoil speaker, have it speak a phrase and then disconnect.  
 
 You can include up to 10 variables and/or device states into your speech string.
 
