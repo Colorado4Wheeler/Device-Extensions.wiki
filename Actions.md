@@ -18,9 +18,13 @@ This is currently the only action available for conversion actions and allows fo
 
 **Introduced In:** Version 1.x
 
-### Speak To Specific Airfoil Speaker
+### Extended Speech
 
-This action gives you the ability to connect to any Airfoil speaker, have it speak a phrase and then disconnect.  Handy if you want to direct notifications to different speakers in different rooms or different speakers for different notifications rather than just what is currently and default connected.
+This action gives you the ability to connect to your system output or any Airfoil speaker, have it speak a phrase and then disconnect.  
+
+You can include up to 10 variables and/or device states into your speech string.
+
+The Airfoil connect and disconnect is handy if you want to direct notifications to different speakers in different rooms or different speakers for different notifications rather than just what is currently and default connected.
 
 **Introduced In:** Version 2.1.0
 
