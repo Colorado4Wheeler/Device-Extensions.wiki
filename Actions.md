@@ -32,11 +32,11 @@ The Airfoil connect and disconnect is handy if you want to direct notifications 
 
 The speech action allows you to add keywords to what you want to say, such as using `%%v:ID` to add the variable with that ID to inject into the spoken phrase:
 
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/action-extended-speech-1.png)
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/action-extended-speech-2.png)
 
 Or you can use `%%ds:ID|STATENAME` to inject the state of STATENAME of device ID into the spoken phrase (note that the pipe symbol must exist between ID and STATENAME):
 
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/action-extended-speech-1.png)
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/action-extended-speech-3.png)
 
 ***
 
