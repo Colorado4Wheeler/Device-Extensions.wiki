@@ -10,13 +10,7 @@ If you need help with Device Extensions you should use the [Device Extensions fo
 
 ## HomeKit / Homebridge Buddy Integration
 
-This device is fully integrated into the [Homebridge Buddy](http://www.indigodomo.com/pluginstore/31/) plugin and utilizes the Homebridge Buddy 3rd Party API to allow you to integrate directly into HomeKit.  To integrate this device:
-
-1. Check the box "Enable for HomeKit"
-2. Select the Homebridge Buddy server to attach this device to
-3. Select the type of device you want this to be in HomeKit
-
-Now this device will automatically be monitored in Homebridge Buddy and any changes you make to it will save through to your Homebridge configuration.  This eliminates the need to include this device in the Homebridge Buddy server configuration.  To remove this from Homebridge/HomeKit simply uncheck the "Enable for HomeKit" checkbox.
+This device is fully integrated into the [Homebridge Buddy](http://www.indigodomo.com/pluginstore/31/) plugin and utilizes the Homebridge Buddy 3rd Party API to allow you to integrate directly into HomeKit.  To integrate this device please refer to the [HomeKit Integration Page](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/HomeKit-Integration).
 
 ## Device State For UI
 
