@@ -38,7 +38,7 @@ The device state will (currently) be the value of the temperature input.  It is 
 
 1. Optionally select a Homebridge Buddy server, you can view more information on this on the [Homebridge Buddy Instructions](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/HomeKit-Integration)
 2. Select your configuration option: This allows you to wrap another thermostat, override the source for temperature or override the source for humidity (more planned in future releases)
-3. Thermostat (Wrap a Thermostat): Select any valid Indigo thermostat to wrap
+3. Thermostat (Wrap a Thermostat): Select any valid Indigo thermostat to wrap - this device will take over any functions or data that you do not explicitly define as having an override, so if you wrap your thermostat and do not define an action to, say, set the heat set point then your "master" thermostat will receive that command.  You do not have to wrap anything at all, this is optional, and then your thermostat will only be as capable as the data and functions you define.
 4. Object: This is currently read-only but indicates the data source for information, such as temperature or set points, or the object to handle functions, such as increase the heat set point or changing the fan mode
 5. Device (for data fields): Any device in Indigo
 6. State (for data fields): Any state or property of the selected device.  Upcoming upgrades will allow you to execute any action, including plugin actions, for the chosen device
