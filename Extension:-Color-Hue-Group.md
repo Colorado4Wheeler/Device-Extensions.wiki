@@ -8,6 +8,10 @@ An extension of the built in virtual device groups, this device group is designe
 
 If you need help with Device Extensions you should use the [Device Extensions forum on the Indio site](http://forums.indigodomo.com/viewforum.php?f=197) rather than using the issues system here since many users of this plugin don't have Git accounts or are unsure how to manage issues via Git.
 
+## Device In Interim Release
+
+The device is still being developed and so it was added to an interim release, meaning if you don't download it from Git and install it then you won't see this new device.  This device will be officially released in 2.1.0.
+
 ## HomeKit / Homebridge Buddy Integration
 
 This device is fully integrated into the [Homebridge Buddy](http://www.indigodomo.com/pluginstore/31/) plugin and utilizes the Homebridge Buddy 3rd Party API to allow you to integrate directly into HomeKit.  To integrate this device please refer to the [HomeKit Integration Page](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/HomeKit-Integration).
