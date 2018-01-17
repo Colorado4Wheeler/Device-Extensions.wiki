@@ -40,6 +40,10 @@ Or you can use `%%ds:ID|STATENAME%%` to inject the state of STATENAME of device 
 
 ![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/action-extended-speech-3.png)
 
+## Action In Interim Release
+
+The action is still being developed and so it was added to an interim release, meaning if you don't download it from Git and install it then you won't see this new action.  This action will be officially released in 2.1.0.
+
 ***
 
 ## Thermostat Actions
