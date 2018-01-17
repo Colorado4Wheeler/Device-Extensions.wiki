@@ -10,7 +10,23 @@ If you need help with Device Extensions you should use the [Device Extensions fo
 
 ***
 
-## Conversion Actions
+## General Actions
+
+### Conversion Action
+
+This action is nearly identical to the normal conversion device except it can be called from an action, trigger or schedule and doesn't require a device at all.  You can direct the converted result to the console log, a variable, text-to-speech (with or without Airfoil) or all three.
+
+**Introduced In:** Version 2.1.0
+
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/actions-conversion.png)
+
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/actions-conversion-menu.png)
+
+**Action In Interim Release**
+
+The action is still being developed and so it was added to an interim release, meaning if you don't download it from Git and install it then you won't see this new action.  This action will be officially released in 2.1.0.
+
+## Device Actions
 
 ### Force Off
 
@@ -20,7 +36,7 @@ This is currently the only action available for conversion actions and allows fo
 
 ### Extended Speech
 
-This action gives you the ability to connect to your system output or any Airfoil speaker, have it speak a phrase and then disconnect.  
+This action gives you the ability to connect to your system output or any Airfoil speaker, have it speak a phrase and then disconnect. 
 
 You can include up to 10 variables and/or device states into your speech string.
 
@@ -40,7 +56,7 @@ Or you can use `%%ds:ID|STATENAME%%` to inject the state of STATENAME of device 
 
 ![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/action-extended-speech-3.png)
 
-## Action In Interim Release
+**Action In Interim Release**
 
 The action is still being developed and so it was added to an interim release, meaning if you don't download it from Git and install it then you won't see this new action.  This action will be officially released in 2.1.0.
 
