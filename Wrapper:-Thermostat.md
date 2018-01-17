@@ -10,7 +10,7 @@ This was primarily designed as a way to get temperature sensor data to pass thro
 
 ## Device In Interim Release
 
-The device is still being developed and so it was added to an interim release, meaning if you don't download it from Git and install it then you won't see this new device.
+The device is still being developed and so it was added to an interim release, meaning if you don't download it from Git and install it then you won't see this new device.  This device will be officially released in 2.1.0.
 
 ## Support For Device Extensions
 
