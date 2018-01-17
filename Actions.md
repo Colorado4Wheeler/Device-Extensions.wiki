@@ -14,7 +14,7 @@ If you need help with Device Extensions you should use the [Device Extensions fo
 
 ### Conversion Action
 
-This action is nearly identical to the normal conversion device except it can be called from an action, trigger or schedule and doesn't require a device at all.  You can direct the converted result to the console log, a variable, text-to-speech (with or without Airfoil) or all three.
+This action is nearly identical to the [normal conversion device](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/Conversion-Devices) except it can be called from an action, trigger or schedule and doesn't require a device at all.  You can direct the converted result to the console log, a variable, text-to-speech (with or without Airfoil) or all three.
 
 **Introduced In:** Version 2.1.0
 
