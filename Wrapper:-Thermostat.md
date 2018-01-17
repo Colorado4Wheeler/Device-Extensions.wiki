@@ -42,19 +42,24 @@ The device state will (currently) be the value of the temperature input.  It is 
 
 ## Device Configuration
 
-1. Select your configuration option: This allows you to wrap another thermostat, override the source for temperature or override the source for humidity (more planned in future releases)
-2. Thermostat (Wrap a Thermostat): Select any valid Indigo thermostat to wrap
-3. Object: Currently only allows device but this will soon allow action groups and variables as well for your data sources or device functions (such as changing the heat/cool set points)
-4. Device: Any device in Indigo
-5. State: Any state or property of the selected device.  Upcoming upgrades will allow you to execute any action, including plugin actions, for the chosen device
-6. Clear Option Setting: If you no longer want to override that particular data set or function you can clear it and that data or function will pass through to the wrapped thermostat if selected or ignored if not
-7. Icon When Idle: The default is to let Indigo automatically determine the icon but you can use any Indigo icon for the status
+1. Optionally select a Homebridge Buddy server, you can view more information on this on the [Homebridge Buddy Instructions](http://www.indigodomo.com/pluginstore/31/)
+2. Select your configuration option: This allows you to wrap another thermostat, override the source for temperature or override the source for humidity (more planned in future releases)
+3. Thermostat (Wrap a Thermostat): Select any valid Indigo thermostat to wrap
+4. Object: This is currently read-only but indicates the data source for information, such as temperature or set points, or the object to handle functions, such as increase the heat set point or changing the fan mode
+5. Device (for data fields): Any device in Indigo
+6. State (for data fields): Any state or property of the selected device.  Upcoming upgrades will allow you to execute any action, including plugin actions, for the chosen device
+7. Action (for function fields): Any action in Indigo
+8. Clear Option Setting: If you no longer want to override that particular data set or function you can clear it and that data or function will pass through to the wrapped thermostat if selected or ignored if not
+9. Icon When Idle: The default is to let Indigo automatically determine the icon but you can use any Indigo icon for the status
+
+### Configurable Data and Functions
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/wrapper-thermostat-options.png)
 
 ### Wrap Thermostat
 ![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/wrapper-thermostat-wrap.png)
 
-### Temperature Source
+### Data Sources (Temperature, Humidity, Heat/Cool Set Points)
 ![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/wrapper-thermostat-temperature.png)
 
-### Humidity Source
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/wrapper-thermostat-humidity.png)
+### Functions (Set Heat/Cool Set Point, HVAC Mode, Fan Mode)
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/wrapper-thermostat-increasesetpoint.png)
