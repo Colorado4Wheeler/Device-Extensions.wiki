@@ -18,13 +18,7 @@ If you need help with Device Extensions you should use the [Device Extensions fo
 
 ## HomeKit / Homebridge Buddy Integration
 
-This device is fully integrated into the [Homebridge Buddy](http://www.indigodomo.com/pluginstore/31/) plugin and utilizes the Homebridge Buddy 3rd Party API to allow you to integrate directly into HomeKit.  To integrate this device:
-
-1. Check the box "Enable for HomeKit"
-2. Select the Homebridge Buddy server to attach this device to
-3. Select the type of device you want this to be in HomeKit
-
-Now this device will automatically be monitored in Homebridge Buddy and any changes you make to it will save through to your Homebridge configuration.  This eliminates the need to include this device in the Homebridge Buddy server configuration.  To remove this from Homebridge/HomeKit simply uncheck the "Enable for HomeKit" checkbox.
+This device is fully integrated into the [Homebridge Buddy](http://www.indigodomo.com/pluginstore/31/) plugin and utilizes the Homebridge Buddy 3rd Party API to allow you to integrate directly into HomeKit. 
 
 ## Indigo Thermostat UI Functionality
 
@@ -42,7 +36,7 @@ The device state will (currently) be the value of the temperature input.  It is 
 
 ## Device Configuration
 
-1. Optionally select a Homebridge Buddy server, you can view more information on this on the [Homebridge Buddy Instructions](http://www.indigodomo.com/pluginstore/31/)
+1. Optionally select a Homebridge Buddy server, you can view more information on this on the [Homebridge Buddy Instructions](https://github.com/Colorado4Wheeler/Device-Extensions/wiki/HomeKit-Integration)
 2. Select your configuration option: This allows you to wrap another thermostat, override the source for temperature or override the source for humidity (more planned in future releases)
 3. Thermostat (Wrap a Thermostat): Select any valid Indigo thermostat to wrap
 4. Object: This is currently read-only but indicates the data source for information, such as temperature or set points, or the object to handle functions, such as increase the heat set point or changing the fan mode
