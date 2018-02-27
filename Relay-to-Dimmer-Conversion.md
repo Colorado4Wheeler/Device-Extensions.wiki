@@ -1,8 +1,16 @@
 # Relay To Dimmer Conversion Device
 
-A filter sensor is a sensor device that will trigger when it's time to change a filter (or any other scheduled thing you can think of).  It was primarily based on the need to use a Filter Sensor in HomeKit and the desire to know when an HVAV filter needed changed based on how many hours the furnace had been running, but was coded to also allow for a more generic use of a time frame of days, weeks or months as well.
+This device allows you to use a relay (on/off) device as a dimmer (on/off/dim) device.  While that sounds quite simple, the methods needed to make this happen are complex because we are _giving_ a relay the ability to dim, now do we do that?  
 
-When used with your Indigo thermostat devices (including the particularly hard to work with Nest), it will monitor the number of hours that your HVAC fan is running - either when it is heating, cooling or just simply has the fan running for whatever reason - because all of these factors force particulates though your filter and dirty them.  Most filter manufacturers recommend changing a filter after 200 hours of use but since most people cannot determine their hour usage you get recommendations for anywhere between 1 and 3 months to change your furnace filter.  This plugin lets you be more exact if you choose.
+The application of this device type may be limited for some users at the moment, it's something that can be expanded for other uses but perhaps it's easier to describe why this device was created in the first place so you better understand it's purpose.
+
+My curtains run on an Add-A-Motor device, which operates in this way: when you turn it on the motor starts pulling the curtain cord until it reaches a stop point, at which point the motor stops, you then turn off the outlet it's attached to and turn it on again to reverse directions.  So, essentially, the curtains operate as a "round robin" kind of device that needs to cycle all the way to the opposite side to come back again, there is no percentage of open or closed, until now.
+
+While this device could potentially be modified for many different uses, it's purpose is this: you calibrate the amount of time it takes for a full circuit of whatever is attached to your relay device and then you can determine how to set that device to a certain percentage based on the time it takes.  For instance, if a full circuit averages 10 seconds to go from one thing to the next then you can calculate that the halfway point is 5 seconds of on time.
+
+That is how this device works, and the reason why it may be more specific than some users need is because it is based on a motor that reverses when it reaches the end of it's run, so all calculations for percentage is based on potentially having to complete a circuit.  For example, if you open a curtain to 50% and decide you want it open 75% you need to first close it, then open it to the proper percentage.  
+
+For lack of a better term, I'm calling this as being targeted towards a Powered Self Reversing Motor.  There.  Could this be changed to support a motor that doesn't require power cycling?  Of course.  How about one that as to wait 30 seconds first?  Yes.  But for now it supports what I've described.
 
 **Introduced In:** Version 2.1.0
 
@@ -20,9 +28,10 @@ This device is fully integrated into the [HomeKit Bridge](http://forums.indigodo
 
 ## Device State For UI
 
-This device is a sensor and, as such, it operates around two primary states: **onState** and **sensorValue**.  The **onState** represents "On" when your filter needs changed while **sensorValue** represents the percentage of your filter's life still available.  Once you go past 100% of what you have defined as the useful life of your filter it will fall into the negatives so that you know, for example, that you are 2.9% more than the useful life of your filter:
+This device appears in the UI like any dimmer device and it acts the same way:
 
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/device-filter-sensor-state-3.png)
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/relay-to-dimmer-state-1.png)
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/relay-to-dimmer-state-1.png)
 
 But when you reset your filter you will return to 100% and an "Off" state:
 
