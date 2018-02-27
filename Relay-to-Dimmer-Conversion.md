@@ -31,34 +31,149 @@ This device is fully integrated into the [HomeKit Bridge](http://forums.indigodo
 This device appears in the UI like any dimmer device and it acts the same way:
 
 ![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/relay-to-dimmer-state-1.png)
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/relay-to-dimmer-state-1.png)
-
-But when you reset your filter you will return to 100% and an "Off" state:
-
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/device-filter-sensor-state-1.png)
-
-And as your device "ticks" with each use of the HVAC fan or each minute that passes, it will be represented as how much filter life is left:
-
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/device-filter-sensor-state-2.png)
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/relay-to-dimmer-state-2.png)
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/relay-to-dimmer-state-3.png)
 
 ## Device Configuration
 
 1. Optionally attach to the Voice API: If you have a supported Voice API plugin then this will allow you to connect to that plugin without having to use that plugins interface
-2. Runtime Method: The way that you want the sensor to "tick" down to zero, it can be based on HVAC usage or time based on days, weeks or months
-3. Runtime hours / Time span: When in HVAC mode runtime hours is how many hours of active HVAC run time until you want to trip the sensor while time span is how many days/weeks/months before you want to trip the sensor
-4. On icon: The icon you want represented in the user interface when the sensor is "on" or tripped
-5. Off icon: The icon you want represented in the user interface when the sensor is "off" or not tripped
+2. Source device: The relay device you want to connect to
+3. On icon: The icon you want represented in the user interface when the sensor is "on" or tripped
+4. Off icon: The icon you want represented in the user interface when the sensor is "off" or not tripped
+5. Calibration mode: Explained below, but helps you calibrate each percentage of "brightness"
 
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/device-filter-sensor-hvac.png)
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/relay-to-dimmer-config.png)
 
-### Sensor Method: Days
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/device-filter-sensor-days.png)
+### Calibration Mode
 
-### Sensor Method: Weeks
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/device-filter-sensor-weeks.png)
+When you select the **Calibration Mode** option in the configuration it sets the device for a simple timed calibration.  First you need to make sure your device is in whatever "open" means to you because it will assume it is "open" or "on" when we start.
 
-### Sensor Method: Months
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/device-filter-sensor-months.png)
+What follows is you turning on your device and turning it off when it reaches the stop point.  Then on again to get to the start point.  You do this three more times (for a total of 6 calibration tests) and the average is the time that will be used for this device from now own when you request for it to open or turn on to a certain percentage.
+
+Once you complete the sixth calibration test the device will automatically leave calibration mode and will operate normally, with the exception that you now have brightness where none existed before.
+
+During calibration you will be show log messages the entire time:
+
+	#####################################################################
+	# CALIBRATION MODE                                                  #
+	#####################################################################
+	# Your device is in calibration mode, all on/off commands will be   #
+	# used for calibration for the next six cycles.  To calibrate       #
+	# use the following steps:                                          #
+	#                                                                   #
+	# Before you begin make sure that your source is ON or OPEN.        #
+	#                                                                   #
+	# 1. Turn ON the device, OFF when source is OFF or CLOSED           #
+	# 2. Turn ON the device, OFF when source ON or OPEN                 #
+	# 3. Repeat steps 1-2 again (total of 6 ON/OFF cycles)              #
+	#                                                                   #
+	# When calibration is complete it will take the device out of       #
+	# calibration mode and it can be controlled normally.               #
+	#####################################################################
+
+	   EPS - Device Extensions         
+
+	#####################################################################
+	# CALIBRATION #1 BEGIN                                              #
+	#####################################################################
+
+	   EPS - Device Extensions         sent "My Curtains" on
+	   Sent INSTEON                    "Add-A-Motor OutletLinc" on
+	   EPS - Device Extensions         
+
+	#####################################################################
+	# CALIBRATION #1 COMPLETE IN 12.0 SECONDS)                           #
+	#####################################################################
+
+	   EPS - Device Extensions         sent "My Curtains" off
+	   Sent INSTEON                    "Add-A-Motor OutletLinc" off
+	   EPS - Device Extensions         
+
+	#####################################################################
+	# CALIBRATION #2 BEGIN                                              #
+	#####################################################################
+
+	   EPS - Device Extensions         sent "My Curtains" on
+	   Sent INSTEON                    "Add-A-Motor OutletLinc" on
+	   EPS - Device Extensions         
+
+	#####################################################################
+	# CALIBRATION #2 COMPLETE IN 12.0 SECONDS)                           #
+	#####################################################################
+
+	   EPS - Device Extensions         sent "My Curtains" off
+	   Sent INSTEON                    "Add-A-Motor OutletLinc" off
+	   EPS - Device Extensions         
+
+	#####################################################################
+	# CALIBRATION #3 BEGIN                                              #
+	#####################################################################
+
+	   EPS - Device Extensions         sent "My Curtains" on
+	   Sent INSTEON                    "Add-A-Motor OutletLinc" on
+	   EPS - Device Extensions         
+
+	#####################################################################
+	# CALIBRATION #3 COMPLETE IN 12.0 SECONDS)                           #
+	#####################################################################
+
+	   EPS - Device Extensions         sent "My Curtains" off
+	   Sent INSTEON                    "Add-A-Motor OutletLinc" off
+	   EPS - Device Extensions         
+
+	#####################################################################
+	# CALIBRATION #4 BEGIN                                              #
+	#####################################################################
+
+	   EPS - Device Extensions         sent "My Curtains" on
+	   Sent INSTEON                    "Add-A-Motor OutletLinc" on
+	   EPS - Device Extensions         
+
+	#####################################################################
+	# CALIBRATION #4 COMPLETE IN 12.0 SECONDS)                           #
+	#####################################################################
+
+	   EPS - Device Extensions         sent "My Curtains" off
+	   Sent INSTEON                    "Add-A-Motor OutletLinc" off
+	   EPS - Device Extensions         
+
+	#####################################################################
+	# CALIBRATION #5 BEGIN                                              #
+	#####################################################################
+
+	   EPS - Device Extensions         sent "My Curtains" on
+	   Sent INSTEON                    "Add-A-Motor OutletLinc" on
+	   EPS - Device Extensions         
+
+	#####################################################################
+	# CALIBRATION #5 COMPLETE IN 12.0 SECONDS)                           #
+	#####################################################################
+
+	   EPS - Device Extensions         sent "My Curtains" off
+	   Sent INSTEON                    "Add-A-Motor OutletLinc" off
+	   EPS - Device Extensions         
+
+	#####################################################################
+	# CALIBRATION #6 BEGIN                                              #
+	#####################################################################
+
+	   EPS - Device Extensions         sent "My Curtains" on
+	   Sent INSTEON                    "Add-A-Motor OutletLinc" on
+	   EPS - Device Extensions         
+
+	#####################################################################
+	# CALIBRATION #6 COMPLETE IN 12.0 SECONDS)                           #
+	#####################################################################
+
+	   EPS - Device Extensions Warning 
+
+	#####################################################################
+	# CALIBRATION COMPLETE                                              #
+	#####################################################################
+	# Results:                                                          #
+	#                                                                   #
+	# Average time to cycle between OPEN and CLOSED: 12 seconds         #
+	#####################################################################
 
 ### Connecting to the Indigo Voice API
-![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/device-filter-sensor-voice-integration.png)
+![](https://github.com/Colorado4Wheeler/Device-Extensions/blob/master/images/relay-to-dimmer-voice-integration.png)
