@@ -1,10 +1,10 @@
 # Relay To Dimmer Conversion Device
 
-This device allows you to use a relay (on/off) device as a dimmer (on/off/dim) device.  While that sounds quite simple, the methods needed to make this happen are complex because we are _giving_ a relay the ability to dim, now do we do that?  
+This device allows you to use a relay (on/off) device as a dimmer (on/off/dim) device.  While that sounds quite simple, the methods needed to make this happen are complex because we are _giving_ a relay the ability to dim, now how do we do that?  
 
 The application of this device type may be limited for some users at the moment, it's something that can be expanded for other uses but perhaps it's easier to describe why this device was created in the first place so you better understand it's purpose.
 
-My curtains run on an Add-A-Motor device, which operates in this way: when you turn it on the motor starts pulling the curtain cord until it reaches a stop point, at which point the motor stops, you then turn off the outlet it's attached to and turn it on again to reverse directions.  So, essentially, the curtains operate as a "round robin" kind of device that needs to cycle all the way to the opposite side to come back again, there is no percentage of open or closed, until now.
+My curtains run on an [Add-A-Motor](https://www.amazon.com/gp/product/B01N8T8OLQ/ref=s9_acsd_hps_bw_c_x_2_w) device, which operates in this way: when you turn it on the motor starts pulling the curtain cord until it reaches a stop point, at which point the motor stops, you then turn off the outlet it's attached to and turn it on again to reverse directions.  So, essentially, the curtains operate as a "round robin" kind of device that needs to cycle all the way to the opposite side to come back again, there is no percentage of open or closed, until now.
 
 While this device could potentially be modified for many different uses, it's purpose is this: you calibrate the amount of time it takes for a full circuit of whatever is attached to your relay device and then you can determine how to set that device to a certain percentage based on the time it takes.  For instance, if a full circuit averages 10 seconds to go from one thing to the next then you can calculate that the halfway point is 5 seconds of on time.
 
